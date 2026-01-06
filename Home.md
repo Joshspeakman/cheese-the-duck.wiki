@@ -13,6 +13,14 @@
     |                  === THE DUCK ===                    |
     |                                                      |
     +======================================================+
+    |              ,~~.                                    |
+    |         ,   (  ^ )>        *                         |
+    |         )`~~'    (                                   |
+    |        (    .__)  )                                  |
+    |         `-.____.,'                                   |
+    |             ||          #                            |
+    |           ~~~~~                                      |
+    +======================================================+
 ```
 
 ## Welcome!
@@ -20,17 +28,10 @@
 **Cheese the Duck** is a terminal-based virtual pet game where you care for your very own duck named Cheese. Feed, play, clean, and bond with your feathered friend as they grow from a tiny duckling into a magnificent adult duck.
 
 ```
-                  ___
-               __(   )__
-              /    o    \
-             |           |
-             |    ____   |
-              \   \__/   /_
-               \___     _/  |>
-                   |   |---'
-                 __|   |__
-                /   \ /   \
-               (___) (___)
+ __         __         __         __ 
+(o>)  -->  (o>)  -->  (^>)  -->  (-~)
+/'/)       /')        '/)        /'/)
+Duckling   Walking    Happy!     Sleeping
 ```
 
 ## Features
@@ -57,11 +58,7 @@
 ---
 
 ```
-            .---.
-           / o   \
-          |   __  |
-           \  \_) |>   "Quack!"
-            `---|--'
-              _|  \
-             (_)  (_)
+ __ 
+(o>)   "Quack!"
+/'/)
 ```
